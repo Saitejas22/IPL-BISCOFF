@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { CricketerArrayComponent } from '../app/ipl/components/cricketerarray/cricketerarray.component';
+import { CricketerArrayComponent } from './cricketerarray.component';
 
 describe('CricketerArrayComponent', () => {
 
